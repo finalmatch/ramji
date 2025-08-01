@@ -20,6 +20,10 @@ resource "azurerm_resource_group" "rg_name" {
 name = "rg_ram"
 location = "east us"
 }
+resource "azurerm resource_group" "name" {
+  name = "jairam"
+  location = "west us"
+}
 
 resource "azurerm_storage_account" "stg_name" {
 name = "storageramji"
